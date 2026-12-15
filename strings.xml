@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_compact_desc">2×2 · текущая пара и отсчёт до конца</string>
+    <string name="widget_medium_desc">4×2 · пара, отсчёт, прогресс и следующая пара</string>
+</resources>
